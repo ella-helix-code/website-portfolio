@@ -2,6 +2,8 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
+import profImage from './assets/EllaSaenz_imageXmas.jpg'
+import ticTacToeScreenshot from './assets/ticTacToeScreenshot.png'
 import './App.css'
 
 function App() {
@@ -11,14 +13,15 @@ function App() {
     <>
       <section id="center">
         <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+          <img src={profImage} className="base" width="200" height="150" alt="" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <h1>Ella Saenz</h1>
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            High school junior interested in medicine and technology.
+            End goal is to become a neurosurgical oncologist who 
+            combines research in AI and clinical data and MRI imaging. 
+            Follow along for the journey!
           </p>
         </div>
         <button
@@ -33,35 +36,23 @@ function App() {
 
       <section id="next-steps">
         <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
+          <h2>Projects</h2>
+          <p>Learning & Creating</p>
           <ul>
             <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
+              <a href="https://ella-helix-code.github.io/tic-tac-toe/" target="_blank">
+                <img src ={ticTacToeScreenshot} className = "base" width="200" height= "140" alt="" />
+                Look at my tic-tac-toe Game!
               </a>
             </li>
           </ul>
         </div>
         <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
           <h2>Connect with us</h2>
           <p>Join the Vite community</p>
           <ul>
             <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
+              <a href="https://github.com/ella-helix-code" target="_blank">
                 <svg
                   className="button-icon"
                   role="presentation"
@@ -69,19 +60,7 @@ function App() {
                 >
                   <use href="/icons.svg#github-icon"></use>
                 </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
+                ella-helix-code
               </a>
             </li>
             <li>
@@ -94,18 +73,6 @@ function App() {
                   <use href="/icons.svg#x-icon"></use>
                 </svg>
                 X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
               </a>
             </li>
           </ul>
